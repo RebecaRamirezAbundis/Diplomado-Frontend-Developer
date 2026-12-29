@@ -1,0 +1,56 @@
+.rojo {
+    color: red;
+}
+
+.azul {
+    color: blue;
+}
+
+.verde {
+    color: green;
+}
+
+.morado {
+    color: purple;
+}
+
+.naranja {
+    color: orange;
+}
+
+h2 {
+    color: red;
+    font-size: 20px;
+}
+
+.primer-renglon {
+    font: italic bold 12px/30px Georgia;
+    color: blue;
+}
+
+#pie-pagina {
+    background-color: lightgray;
+    height: 100px;
+    font: bold 20px/30px Helvetica;
+}
+
+#ultimo-articulo {
+    border: 1px solid black;
+    box-shadow: 10px 10px gray;
+    padding: 10px;
+    letter-spacing: 1px;
+    text-align: left;
+    min-width: 400px;
+    margin: 5px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* MENÚ HORIZONTAL */
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}

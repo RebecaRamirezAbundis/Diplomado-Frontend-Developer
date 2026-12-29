@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+</head>
+<body>
+    <custom-button> Pulsar </custom-button>
+    <custom-button> Pulsar 2 </custom-button>
+    <custom-button> Pulsar 3 </custom-button>
+    <button is="custom-button2"> Pulsar boton </button>
+    <nuevo-template/>
+<script>
+    class CustomButton extends HTMLElement {
+        constructor() {
+            super();
+            this.addEventListener('click', function () {
+                alert('Button clicked!');
+            })
+            shadow.appendChild(button);
+        }
+    }
+    window.customElements.define('custom-button', CustomButton);
+
+    class CustomButton2 extends HTMLButtonElement {
+        constructor() {
+            super();
+            this.addEventListener('click', function () {
+                alert('Button clicked!');
+            })
+            shadow.appendChild(button);
+        }
+    }
+    window.customElements.define('custom-button2', CustomButton2 , { extends: 'button' });
+</script>
+<template id="miTemplate">
+    <h1> Mi Template</h1>
+    <script>
+        class MiTemplate extends HTMLElement {
+            constructor() {
+                super();
+                const content = document.querySelector('#miTemplate').content;
+                const templateContent = template.content;
+            this.appendChild(document.importNode(content,true));
+            }
+        }
+        window.customElements.define('nuevo-template', MiTemplate);
+    </script>
+</template>
+</body>
+</html>

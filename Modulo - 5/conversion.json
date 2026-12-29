@@ -1,0 +1,30 @@
+{
+  "data": {
+    "_demo": {
+      "message": "You just ran a test against the demo key. To get real data, sign up for an API key here: https://restcountries.com/sign-up. Below is an example of the response shape you would get back from a real query.",
+      "signup_url": "https://restcountries.com/sign-up"
+    },
+    "objects": [
+      {
+        "from": {
+          "code": "USD",
+          "name": "United States dollar",
+          "symbol": "$"
+        },
+        "to": {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€"
+        },
+        "amount": 100,
+        "rate": 0.91080569,
+        "result": 91.080569,
+        "as_of": 1794960000
+      }
+    ],
+    "meta": {
+      "total": 1,
+      "request_id": "c15c4a53-8352-4f68-9ab3-e164dfd9d6ee"
+    }
+  }
+}

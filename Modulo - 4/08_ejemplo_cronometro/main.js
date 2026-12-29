@@ -1,0 +1,10 @@
+import Digito from './digito/digito.js';
+import contenedorDigitos from './contenedorDigitos/contenedorDigitos.js';
+import Puntos from './punto/punto.js';
+import boton from './boton/boton.js';
+import cronometro from './cronometro/cronometro.js';
+window.customElements.define('wc-digito', Digito);
+window.customElements.define('wc-contenedor-digitos', contenedorDigitos);
+window.customElements.define('wc-puntos',Puntos);
+window.customElements.define('wc-boton',boton);
+window.customElements.define('wc-cronometro',cronometro);
