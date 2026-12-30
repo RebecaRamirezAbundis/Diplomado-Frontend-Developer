@@ -1,0 +1,52 @@
+name: Publicar TeamFlow en GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: Modulo-5/TeamFlow/package-lock.json
+
+      - name: Instalar dependencias
+        run: npm ci
+        working-directory: Modulo-5/TeamFlow
+
+      - name: Compilar TeamFlow
+        run: npm run build
+        working-directory: Modulo-5/TeamFlow
+
+      - name: Preparar archivos
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: Modulo-5/TeamFlow/dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+
+    steps:
+      - name: Publicar aplicación
+        id: deployment
+        uses: actions/deploy-pages@v4

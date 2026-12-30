@@ -1,0 +1,20 @@
+
+{
+  "name": "TeamFlow - Organizador de actividades",
+  "short_name": "TeamFlow",
+  "description": "Organizador de actividades de equipo",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F7FC",
+  "theme_color": "#6558D3",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/images/team.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

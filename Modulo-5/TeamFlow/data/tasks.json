@@ -1,0 +1,35 @@
+
+[
+  {
+    "id": 1,
+    "title": "Diseñar la pantalla de inicio",
+    "description": "Crear la propuesta visual del dashboard.",
+    "responsible": "Ana",
+    "status": "En progreso",
+    "priority": "Alta"
+  },
+  {
+    "id": 2,
+    "title": "Investigar usuarios",
+    "description": "Realizar entrevistas para conocer sus necesidades.",
+    "responsible": "Carlos",
+    "status": "Pendiente",
+    "priority": "Media"
+  },
+  {
+    "id": 3,
+    "title": "Desarrollar prototipo",
+    "description": "Preparar un prototipo navegable.",
+    "responsible": "María",
+    "status": "Completada",
+    "priority": "Alta"
+  },
+  {
+    "id": 4,
+    "title": "Revisar accesibilidad",
+    "description": "Comprobar contraste y navegación.",
+    "responsible": "Ana",
+    "status": "Pendiente",
+    "priority": "Baja"
+  }
+]

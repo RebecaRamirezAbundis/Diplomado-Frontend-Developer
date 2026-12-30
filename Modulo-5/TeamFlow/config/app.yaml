@@ -1,0 +1,18 @@
+app:
+  name: TeamFlow
+  description: Organizador de actividades de equipo
+  version: 1.0.0
+
+dashboard:
+  title: Panel de trabajo
+  welcome: ¡Hola! Bienvenido a TeamFlow
+
+statuses:
+  - Pendiente
+  - En progreso
+  - Completada
+
+priorities:
+  - Alta
+  - Media
+  - Baja

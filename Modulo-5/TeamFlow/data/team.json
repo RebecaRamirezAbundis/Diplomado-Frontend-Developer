@@ -1,0 +1,18 @@
+
+[
+  {
+    "id": 1,
+    "name": "Ana López",
+    "role": "Diseñadora UX/UI"
+  },
+  {
+    "id": 2,
+    "name": "Carlos Pérez",
+    "role": "Desarrollador Frontend"
+  },
+  {
+    "id": 3,
+    "name": "María Torres",
+    "role": "Project Manager"
+  }
+]
